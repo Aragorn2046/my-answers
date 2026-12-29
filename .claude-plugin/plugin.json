@@ -1,0 +1,25 @@
+{
+  "name": "my-answers",
+  "displayName": "My answers",
+  "version": "0.6.5",
+  "description": "The questions you asked in a session, with the gist of each answer, in a My answers pane.",
+  "author": {
+    "name": "Aragorn2046"
+  },
+  "license": "MIT",
+  "types": "./types/index.d.ts",
+  "keywords": [
+    "answers",
+    "ui",
+    "mod",
+    "function-hooks"
+  ],
+  "userConfig": {
+    "openOnStart": {
+      "type": "boolean",
+      "default": true,
+      "title": "Open on start",
+      "description": "Open the My answers pane at session start and on the first prompt after clearing or resuming"
+    }
+  }
+}
